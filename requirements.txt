@@ -8,11 +8,11 @@ numpy>=1.26
 scikit-learn>=1.4
 xgboost>=2.0
 
-# === Giải thích mô hình (bắt buộc theo yêu cầu thầy) ===
+# === Giải thích mô hình ===
 shap>=0.44
 
 # === Trực quan hóa ===
 matplotlib>=3.8
 
-# === Baseline fuzzer thật (tùy chọn, nặng) ===
+# === Baseline fuzzer  ===
 # schemathesis>=3.25
