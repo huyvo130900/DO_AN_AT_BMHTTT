@@ -1,0 +1,18 @@
+# === HTTP client + cấu hình ===
+requests>=2.31
+PyYAML>=6.0
+
+# === Dữ liệu + học máy ===
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+
+# === Giải thích mô hình (bắt buộc theo yêu cầu thầy) ===
+shap>=0.44
+
+# === Trực quan hóa ===
+matplotlib>=3.8
+
+# === Baseline fuzzer thật (tùy chọn, nặng) ===
+# schemathesis>=3.25

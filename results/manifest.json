@@ -1,0 +1,46 @@
+{
+  "recorded_at_utc": "2026-12-14T15:06:38.801973+00:00",
+  "labs": {
+    "dvra": {
+      "repo": "https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game",
+      "commit": "d32d09972aec7830f5f1d4a5d274cac7aae7eb82",
+      "image": "sha256:89ed01f2260d58a7ca72e43b4a656e079f85a600e3789a8769cba2f063cf84b1",
+      "base_url": "http://localhost:8091",
+      "openapi_sha256": "97ad8622bae2a589c0384617ccd19ed46bd996fa06ff4ceb4af096637909442b",
+      "license": "GPL-3.0"
+    },
+    "vampi": {
+      "repo": "https://github.com/erev0s/VAmPI",
+      "commit": "9d79f9dc3cdab2ed27028d52586bf2368cff3aa6",
+      "image": "sha256:cb07cf6ad78a0797d9f32b2c0beccb9f56af1db477b4dd690d82236aadaf3b8f",
+      "base_url": "http://localhost:5002",
+      "mode": "vulnerable=1"
+    },
+    "crapi": {
+      "repo": "https://github.com/OWASP/crAPI",
+      "commit": "b5fc307f3e5f875809b095b771108ef342a33724",
+      "image": "sha256:5d1db5b3ba8e02bc68711ec6fc4e35ed7cd8b87e63785ece9e7ff5b5e36c5260",
+      "base_url": "http://localhost:8888",
+      "bola": "GET /identity/api/v2/vehicle/{id}/location"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "data": {
+    "total": 410,
+    "by_label": {
+      "0": 305,
+      "1": 105
+    },
+    "by_lab": {
+      "crapi": 30,
+      "dvra": 250,
+      "vampi": 130
+    }
+  }
+}

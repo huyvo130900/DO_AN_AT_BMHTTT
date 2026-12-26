@@ -1,0 +1,20 @@
+{
+  "id_owner_is_other": 2.96044,
+  "resp_len": 1.12826,
+  "status": 0.87731,
+  "elapsed_ms": 0.24621,
+  "actor_is_attacker": 0.15184,
+  "resp_contains_victim_marker": 0.09114,
+  "method_GET": 0.0,
+  "method_POST": 0.0,
+  "method_PUT": 0.0,
+  "method_PATCH": 0.0,
+  "method_DELETE": 0.0,
+  "status_2xx": 0.0,
+  "status_4xx": 0.0,
+  "id_in_path": 0.0,
+  "id_in_body": 0.0,
+  "actor_has_token": 0.0,
+  "token_matches_owner": 0.0,
+  "seq_pos": 0.0
+}

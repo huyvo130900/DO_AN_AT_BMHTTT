@@ -1,0 +1,49 @@
+# Cấu hình các lab API lỗ hổng công khai dùng để SINH DỮ LIỆU THẬT.
+# Mỗi lab phải tự dựng bằng Docker trước khi chạy collector. KHÔNG nhắm hệ thống thật.
+
+labs:
+  dvra:
+    name: "Damn Vulnerable RESTaurant API"
+    base_url: "http://localhost:8091"
+    openapi: "http://localhost:8091/openapi.json"
+    repo: "https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game"
+    license: "GPL-3.0"
+    roles:
+      victim:   { register: true }   # tạo user nạn nhân khi chạy
+      attacker: { register: true }   # tạo user tấn công khi chạy
+    # Ground-truth: các endpoint đã biết có BOLA (để gán nhãn + tính TP/FP/FN).
+    # Điền sau khi soi OpenAPI của lab (prepare).
+    ground_truth_bola: []
+
+  vampi:
+    name: "VAmPI - Vulnerable API"
+    base_url: "http://localhost:5000"
+    openapi: "http://localhost:5000/openapi.json"
+    repo: "https://github.com/erev0s/VAmPI"
+    license: "see-repo"
+    enabled: false   # bật khi đã dựng Docker
+    roles:
+      victim:   { register: true }
+      attacker: { register: true }
+    ground_truth_bola: []
+
+  crapi:
+    name: "crAPI - Completely Ridiculous API (OWASP)"
+    base_url: "http://localhost:8888"
+    openapi: null   # crAPI không phơi OpenAPI đầy đủ -> crawl thủ công
+    repo: "https://github.com/OWASP/crAPI"
+    license: "Apache-2.0"
+    enabled: false
+    roles:
+      victim:   { register: true }
+      attacker: { register: true }
+    ground_truth_bola: []
+
+# Tham số thí nghiệm
+experiment:
+  seeds: [0, 1, 2, 3, 4]      # >=5 seed để kiểm định thống kê
+  arms:                        # các "nhánh" kiểm thử để so sánh (RQ1)
+    - A0_stateless_baseline
+    - A1_stateful_path_only
+    - A2_stateful_full
+    - A3_stateful_no_verify

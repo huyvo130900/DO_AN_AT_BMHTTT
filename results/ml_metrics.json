@@ -1,0 +1,869 @@
+{
+  "data": {
+    "total": 410,
+    "by_label": {
+      "0": 305,
+      "1": 105
+    },
+    "by_lab": {
+      "dvra": 250,
+      "vampi": 130,
+      "crapi": 30
+    }
+  },
+  "labs": [
+    "crapi",
+    "dvra",
+    "vampi"
+  ],
+  "in_lab": {
+    "full": {
+      "logreg": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "decision_tree": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "random_forest": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "svm_rbf": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "knn": {
+        "f1": {
+          "mean": 0.9504,
+          "lo": 0.906,
+          "hi": 0.9867
+        },
+        "auroc": {
+          "mean": 0.9949,
+          "lo": 0.9872,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "gaussian_nb": {
+        "f1": {
+          "mean": 0.9733,
+          "lo": 0.9333,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 0.9949,
+          "lo": 0.9872,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "xgboost": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      }
+    },
+    "drop_leaky": {
+      "logreg": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "decision_tree": {
+        "f1": {
+          "mean": 0.9867,
+          "lo": 0.96,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 0.9975,
+          "lo": 0.9926,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "random_forest": {
+        "f1": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "svm_rbf": {
+        "f1": {
+          "mean": 0.9968,
+          "lo": 0.9905,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 0.9939,
+          "lo": 0.9818,
+          "hi": 1.0
+        }
+      },
+      "knn": {
+        "f1": {
+          "mean": 0.9504,
+          "lo": 0.906,
+          "hi": 0.9867
+        },
+        "auroc": {
+          "mean": 0.9949,
+          "lo": 0.9872,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "gaussian_nb": {
+        "f1": {
+          "mean": 0.9733,
+          "lo": 0.9333,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 0.9949,
+          "lo": 0.9872,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        }
+      },
+      "xgboost": {
+        "f1": {
+          "mean": 0.9933,
+          "lo": 0.98,
+          "hi": 1.0
+        },
+        "auroc": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "recall": {
+          "mean": 0.9879,
+          "lo": 0.9636,
+          "hi": 1.0
+        }
+      }
+    }
+  },
+  "cross_lab": {
+    "full": {
+      "train=dvra+vampi__test=crapi": {
+        "logreg": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "decision_tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 20
+          },
+          "n_test": 30
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 20
+          },
+          "n_test": 30
+        },
+        "svm_rbf": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.5,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "knn": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.5,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "gaussian_nb": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.5,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "xgboost": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 20
+          },
+          "n_test": 30
+        }
+      },
+      "train=crapi+vampi__test=dvra": {
+        "logreg": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "decision_tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 0,
+            "tp": 45
+          },
+          "n_test": 250
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 0,
+            "tp": 45
+          },
+          "n_test": 250
+        },
+        "svm_rbf": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 0.9973,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "knn": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "gaussian_nb": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "xgboost": {
+          "accuracy": 0.824,
+          "precision": 0.5059,
+          "recall": 0.9556,
+          "f1": 0.6615,
+          "auroc": 0.9691,
+          "confusion_matrix": {
+            "tn": 163,
+            "fp": 42,
+            "fn": 2,
+            "tp": 43
+          },
+          "n_test": 250
+        }
+      },
+      "train=crapi+dvra__test=vampi": {
+        "logreg": {
+          "accuracy": 0.9615,
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 85,
+            "fp": 5,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "decision_tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 90,
+            "fp": 0,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 90,
+            "fp": 0,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "svm_rbf": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 90,
+            "fp": 0,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "knn": {
+          "accuracy": 0.9231,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 80,
+            "fp": 10,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "gaussian_nb": {
+          "accuracy": 0.9231,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 80,
+            "fp": 10,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "xgboost": {
+          "accuracy": 0.6923,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.95,
+          "confusion_matrix": {
+            "tn": 90,
+            "fp": 0,
+            "fn": 40,
+            "tp": 0
+          },
+          "n_test": 130
+        }
+      }
+    },
+    "drop_leaky": {
+      "train=dvra+vampi__test=crapi": {
+        "logreg": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "decision_tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 20
+          },
+          "n_test": 30
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 20
+          },
+          "n_test": 30
+        },
+        "svm_rbf": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.5,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "knn": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.5,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "gaussian_nb": {
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.5,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 20,
+            "tp": 0
+          },
+          "n_test": 30
+        },
+        "xgboost": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 10,
+            "fp": 0,
+            "fn": 0,
+            "tp": 20
+          },
+          "n_test": 30
+        }
+      },
+      "train=crapi+vampi__test=dvra": {
+        "logreg": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "decision_tree": {
+          "accuracy": 0.8,
+          "precision": 0.4706,
+          "recall": 0.8889,
+          "f1": 0.6154,
+          "auroc": 0.8347,
+          "confusion_matrix": {
+            "tn": 160,
+            "fp": 45,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "random_forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 0,
+            "tp": 45
+          },
+          "n_test": 250
+        },
+        "svm_rbf": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 0.9756,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "knn": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "gaussian_nb": {
+          "accuracy": 0.98,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 205,
+            "fp": 0,
+            "fn": 5,
+            "tp": 40
+          },
+          "n_test": 250
+        },
+        "xgboost": {
+          "accuracy": 0.844,
+          "precision": 0.5357,
+          "recall": 1.0,
+          "f1": 0.6977,
+          "auroc": 0.9922,
+          "confusion_matrix": {
+            "tn": 166,
+            "fp": 39,
+            "fn": 0,
+            "tp": 45
+          },
+          "n_test": 250
+        }
+      },
+      "train=crapi+dvra__test=vampi": {
+        "logreg": {
+          "accuracy": 0.9615,
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 85,
+            "fp": 5,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "decision_tree": {
+          "accuracy": 0.9615,
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "auroc": 0.9722,
+          "confusion_matrix": {
+            "tn": 85,
+            "fp": 5,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "random_forest": {
+          "accuracy": 0.9615,
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 85,
+            "fp": 5,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "svm_rbf": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "auroc": 1.0,
+          "confusion_matrix": {
+            "tn": 90,
+            "fp": 0,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "knn": {
+          "accuracy": 0.9231,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 80,
+            "fp": 10,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "gaussian_nb": {
+          "accuracy": 0.9231,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "auroc": 0.9444,
+          "confusion_matrix": {
+            "tn": 80,
+            "fp": 10,
+            "fn": 0,
+            "tp": 40
+          },
+          "n_test": 130
+        },
+        "xgboost": {
+          "accuracy": 0.6923,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "auroc": 0.9486,
+          "confusion_matrix": {
+            "tn": 90,
+            "fp": 0,
+            "fn": 40,
+            "tp": 0
+          },
+          "n_test": 130
+        }
+      }
+    }
+  }
+}

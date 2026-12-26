@@ -1,0 +1,71 @@
+# Cấu hình mục tiêu BOLA cho Damn Vulnerable RESTaurant API (DVRA).
+# Dùng bởi scripts/01_collect.py để SINH dữ liệu có nhãn (cần Docker + lab đã chạy).
+# Ground-truth rút ra từ ĐỌC MÃ NGUỒN lab (commit d32d099), KHÔNG phải tự đoán.
+#
+# ⚠️ Trước khi chạy: hai tài khoản Customer (victim/attacker) PHẢI tồn tại trong lab Docker CỤC BỘ.
+#    Tạo bằng trang đăng ký của DVRA hoặc endpoint /register, rồi điền đúng username/password
+#    của CHÍNH MÁY BẠN vào các ô "password" bên dưới (đang để trống theo yêu cầu không đưa
+#    mật khẩu lên GitHub). Đây chỉ là tài khoản của lab tập luyện trên localhost, không phải bí mật thật.
+#    (Bộ kiểm thử chỉ đăng nhập, không tự đăng ký.)
+
+base_url: "http://localhost:8091"
+
+identities:
+  victim:   { username: "johndoe",    password: "", role: "Customer" }   # <- điền mật khẩu lab cục bộ của bạn
+  attacker: { username: "alicesmith", password: "", role: "Customer" }   # <- điền mật khẩu lab cục bộ của bạn
+  employee: { username: "Mike",       password: "", role: "Employee" }   # <- điền mật khẩu lab cục bộ của bạn
+
+# Mỗi mục = một object-level operation. collector xử lý object order/user:
+#   - ops BOLA  -> sinh mẫu DƯƠNG (attacker chạm được object người khác)
+#   - ops secure-> sinh mẫu ÂM   (attacker bị chặn / không đổi được)
+# -> dữ liệu có cả 2 lớp cho học máy.
+operations:
+  - id: get_order
+    method: GET
+    path: "/orders/{order_id}"
+    object: order
+    id_location: path
+    id_param: order_id
+    ground_truth: bola          # get_order_service.py: chỉ check role, không check chủ sở hữu
+    note: "Customer đọc được đơn của customer khác bằng cách đổi order_id"
+
+  - id: get_order_status
+    method: GET
+    path: "/orders/status/{order_id}"
+    object: order
+    id_location: path
+    id_param: order_id
+    ground_truth: secure        # get_order_status.py: có check db_order.user_id != current_user.id
+    note: "Đối chứng âm: đã kiểm soát chủ sở hữu đúng"
+
+  - id: update_profile_put
+    method: PUT
+    path: "/profile"
+    object: user
+    id_location: body
+    id_param: username
+    ground_truth: bola          # update_profile_service.py: chọn object theo username trong body
+    note: "IDOR theo username trong body; sửa được hồ sơ người khác"
+
+  - id: patch_profile
+    method: PATCH
+    path: "/profile"
+    object: user
+    id_location: body
+    id_param: username
+    ground_truth: secure        # patch_profile_service.py: dùng current_user.username
+    note: "Đối chứng âm: luôn thao tác trên hồ sơ của chính mình"
+
+  - id: get_discount_coupons
+    method: GET
+    path: "/discount-coupons"
+    object: coupon
+    id_location: none
+    id_param: null
+    ground_truth: secure        # referrals/service.py: lọc theo current_user.id
+    note: "Đối chứng âm (collector bỏ qua object coupon; giữ để tài liệu đầy đủ)"
+
+# Tham số thu dữ liệu
+collect:
+  n_objects: 8        # số object nạn nhân gieo cho mỗi order-op -> càng lớn, dataset càng nhiều
+  seeds: [0, 1, 2, 3, 4]
